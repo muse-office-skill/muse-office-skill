@@ -1,0 +1,5 @@
+name: "muse_office"
+title: "Muse 虛擬辦公室"
+description: "幫用戶組建 AI 員工團隊同 3D 虛擬辦公室，員工先行、部門後生；包括剪片工作室預設同廣東話字幕校對流程。"
+category: "Work and knowledge"
+include_in_prompt: true
